@@ -23,7 +23,7 @@ END {
     if (!near(px[k], ex) || !near(py[k], ey)) { print "NG: パッド " k " が (" px[k] ", " py[k] ")。正しくは (" ex ", " ey ")"; bad++ }
   }
   if (pads != 30) { print "NG: パッドが " pads " 個（30 個のはず）"; bad++ }
-  n = split("49,5 4.5,5 49,49 4.5,49", want, " ")
+  n = split("49,5 5,5 49,49 5,49", want, " ")
   for (i = 1; i <= n; i++) {
     if (!(want[i] in hole)) { print "NG: 取付穴 (" want[i] ") が無い"; bad++ }
     else if (!near(hole[want[i]], 3.5)) { print "NG: 取付穴 (" want[i] ") の径が " hole[want[i]]; bad++ }

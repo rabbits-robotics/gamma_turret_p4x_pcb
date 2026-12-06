@@ -458,7 +458,7 @@
 		(uuid "cccccccc-0000-4000-8000-000000000049")
 	)
 	(pad "" np_thru_hole circle
-		(at 4.5 5)
+		(at 5 5)
 		(size 3.5 3.5)
 		(drill 3.5)
 		(layers "*.Cu" "*.Mask")
@@ -472,10 +472,21 @@
 		(uuid "cccccccc-0000-4000-8000-000000000051")
 	)
 	(pad "" np_thru_hole circle
-		(at 4.5 49)
+		(at 5 49)
 		(size 3.5 3.5)
 		(drill 3.5)
 		(layers "*.Cu" "*.Mask")
 		(uuid "cccccccc-0000-4000-8000-000000000052")
+	)
+	(model "${KIPRJMOD}/gamma_turret_p4x.3dshapes/CoreP4X.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
 	)
 )
